@@ -1,0 +1,13 @@
+$ node olcum.mjs
+Node v24.13.0, 40 istek, toplam is suresi 4861 ms, sunucu kapasitesi 10
+strateji | ortanca ms | sunucuda en yuksek eszamanli | 200 | 429 | sonuc  (200/429: son turda, hata sonrasi arka planda bitenler dahil)
+sirali (for...of + await) | 5208 | 1 | 40 | 0 | basarili
+Promise.all (hepsi birden) | 7 | 10 | 10 | 30 | HATA: HTTP 429
+Promise.allSettled (hepsi birden) | 203 | 10 | 10 | 30 | HATA: 30 istek reddedildi
+parti parti (10lu Promise.all) | 809 | 10 | 40 | 0 | basarili
+havuz limit=2 | 2632 | 2 | 40 | 0 | basarili
+havuz limit=5 | 1137 | 5 | 40 | 0 | basarili
+havuz limit=10 | 637 | 10 | 40 | 0 | basarili
+havuz limit=20 | 2 | 10 | 10 | 10 | HATA: HTTP 429
+
+[cikis kodu: 0]

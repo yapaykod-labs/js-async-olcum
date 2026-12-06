@@ -1,0 +1,5 @@
+$ node 16_timeout_ref.mjs
+iş bitti
+süreç kapandı: 25 ms
+
+[cikis kodu: 0]

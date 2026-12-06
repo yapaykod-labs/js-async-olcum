@@ -1,0 +1,7 @@
+$ node 09_iptal.mjs
+timeout   -> TimeoutError | The operation was aborted due to timeout
+abort()   -> AbortError | This operation was aborted
+any()     -> TimeoutError (251 ms)
+reason    -> Error | sayfa kapatıldı
+
+[cikis kodu: 0]

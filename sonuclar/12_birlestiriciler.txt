@@ -1,0 +1,8 @@
+$ node 12_birlestiriciler.mjs
+all        (69 ms) -> HATA: Error: Bozuk Kargo yanıt vermedi
+allSettled (135 ms) -> [{"status":"fulfilled","value":{"firma":"Hızlı Kargo","fiyat":89}},{"status":"fulfilled","value":{"firma":"Ucuz Kargo","fiyat":64}},{"status":"rejected","reason":"Bozuk Kargo yanıt vermedi"}]
+race       (31 ms) -> {"firma":"Hızlı Kargo","fiyat":89}
+any        (31 ms) -> {"firma":"Hızlı Kargo","fiyat":89}
+any (hepsi bozuk) (31 ms) -> HATA: AggregateError: All promises were rejected [2 hata]
+
+[cikis kodu: 0]

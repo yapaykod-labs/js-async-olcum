@@ -1,0 +1,5 @@
+$ node 15_son_care.mjs
+100 ms sonra: süreç hâlâ ayakta
+yakalanmamış red: stok bulunamadı: 42
+
+[cikis kodu: 1]

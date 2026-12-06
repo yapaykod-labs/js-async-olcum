@@ -1,0 +1,13 @@
+$ node 19_filter_foreach_hata.mjs
+filter(async): [ 'kalem', 'defter', 'silgi' ]
+doğrusu      : [ 'kalem', 'defter' ]
+file:///./19_filter_foreach_hata.mjs:14
+    if (!(await stoktaVarMi(u))) throw new Error(`${u} stokta yok`);
+                                       ^
+
+Error: silgi stokta yok
+    at file:///./19_filter_foreach_hata.mjs:14:40
+
+Node.js v24.13.0
+
+[cikis kodu: 1]

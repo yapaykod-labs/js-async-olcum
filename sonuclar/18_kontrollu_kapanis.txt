@@ -1,0 +1,6 @@
+$ node 18_kontrollu_kapanis.mjs
+sunucu ayakta
+açık istekler bitti, sunucu kapandı
+yakalanmamış red: stok bulunamadı: 42
+
+[cikis kodu: 1]

@@ -1,0 +1,9 @@
+$ node 17_sunucu_girdi_testi.mjs
+GET //          -> HTTP/1.1 400 Bad Request
+ms=abc        -> 400 gecersiz ms
+ms=-5         -> 400 gecersiz ms
+ms=1000000000 -> 400 gecersiz ms
+ms=2.5        -> 400 gecersiz ms
+iptal sonrası yeni istek -> 200
+
+[cikis kodu: 0]

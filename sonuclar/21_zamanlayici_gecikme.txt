@@ -1,0 +1,4 @@
+$ node 21_zamanlayici_gecikme.mjs
+win32, Node v24.13.0: 40 zamanlayıcıda toplam gecikme 283 ms (zamanlayıcı başına 7.1 ms)
+
+[cikis kodu: 0]

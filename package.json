@@ -1,0 +1,13 @@
+{
+  "name": "js-async-olcum",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Node 24'te sıralı, Promise.all, parti ve sınırlı havuz stratejilerinin yerel bir sunucuya karşı ölçümü; async/await tuzaklarının çalıştırılabilir örnekleri",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=24" },
+  "scripts": {
+    "olcum": "node olcum.mjs",
+    "hepsi": "node hepsini-calistir.mjs"
+  }
+}

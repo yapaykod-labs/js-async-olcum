@@ -1,0 +1,5 @@
+$ node 06_race_sizinti.mjs
+23 ms: rapor hazır
+süreç kapandı: 3008 ms
+
+[cikis kodu: 0]

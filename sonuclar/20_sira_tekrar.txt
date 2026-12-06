@@ -1,0 +1,5 @@
+$ node 20_sira_tekrar.mjs
+02_sira.mjs önce gelen: {"setImmediate":9,"setTimeout 0":1}
+02_sira.cjs önce gelen: {"setTimeout 0":3,"setImmediate":7}
+
+[cikis kodu: 0]

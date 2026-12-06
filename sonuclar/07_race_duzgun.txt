@@ -1,0 +1,5 @@
+$ node 07_race_duzgun.mjs
+36 ms: rapor hazır
+süreç kapandı: 41 ms
+
+[cikis kodu: 0]

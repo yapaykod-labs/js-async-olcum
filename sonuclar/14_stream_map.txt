@@ -1,0 +1,5 @@
+$ node 14_stream_map.mjs
+40 sonuç, 638 ms, sunucuda en yüksek eşzamanlı: 10, 429: 0
+sıra korunuyor mu: true
+
+[cikis kodu: 0]

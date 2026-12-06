@@ -1,0 +1,4 @@
+$ node --expose-gc 08_race_bellek.mjs temizlemeden 1024
+temizlemeden, sonuç 1024 bayt: heap farkı 86.3 MiB, bekleyen zamanlayıcı: 50000
+
+[cikis kodu: 0]

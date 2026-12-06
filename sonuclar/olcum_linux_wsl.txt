@@ -1,0 +1,12 @@
+$ node olcum.mjs ; node 21_zamanlayici_gecikme.mjs   (WSL2 Ubuntu, Linux, ayni makine)
+Node v24.22.1, 40 istek, toplam is suresi 4861 ms, sunucu kapasitesi 10
+strateji | ortanca ms | sunucuda en yuksek eszamanli | 200 | 429 | sonuc  (200/429: son turda, hata sonrasi arka planda bitenler dahil)
+sirali (for...of + await) | 4915 | 1 | 40 | 0 | basarili
+Promise.all (hepsi birden) | 6 | 10 | 10 | 30 | HATA: HTTP 429
+Promise.allSettled (hepsi birden) | 191 | 10 | 10 | 30 | HATA: 30 istek reddedildi
+parti parti (10lu Promise.all) | 783 | 10 | 40 | 0 | basarili
+havuz limit=2 | 2500 | 2 | 40 | 0 | basarili
+havuz limit=5 | 1083 | 5 | 40 | 0 | basarili
+havuz limit=10 | 596 | 10 | 40 | 0 | basarili
+havuz limit=20 | 2 | 10 | 10 | 10 | HATA: HTTP 429
+linux, Node v24.22.1: 40 zamanlayıcıda toplam gecikme 10 ms (zamanlayıcı başına 0.2 ms)

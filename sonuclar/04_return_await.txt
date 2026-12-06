@@ -1,0 +1,5 @@
+$ node 04_return_await.mjs
+return await -> yedek kur: 1.00
+return       -> catch atlandı, hata dışarı sızdı: kur servisi yanıt vermedi
+
+[cikis kodu: 0]

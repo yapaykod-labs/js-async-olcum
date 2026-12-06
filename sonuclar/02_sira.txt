@@ -1,0 +1,12 @@
+$ node 02_sira.mjs
+senkron: başladı
+async fonksiyonun await öncesi kısmı
+senkron: bitti
+then
+queueMicrotask
+await sonrası
+process.nextTick
+setImmediate
+setTimeout 0
+
+[cikis kodu: 0]

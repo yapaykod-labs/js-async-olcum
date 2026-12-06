@@ -1,0 +1,7 @@
+$ node 01_foreach.mjs
+bitti, rapor gönderiliyor
+kaydedildi: 101
+kaydedildi: 102
+kaydedildi: 103
+
+[cikis kodu: 0]

@@ -1,0 +1,16 @@
+$ node 03_yakalanmamis.mjs
+bu satır çalışır mı?
+file:///./03_yakalanmamis.mjs:2
+  throw new Error(`stok bulunamadı: ${urunId}`);
+        ^
+
+Error: stok bulunamadı: 42
+    at stokDus (file:///./03_yakalanmamis.mjs:2:9)
+    at file:///./03_yakalanmamis.mjs:5:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:413:25)
+    at async onImport.tracePromise.__proto__ (node:internal/modules/esm/loader:660:26)
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+
+Node.js v24.13.0
+
+[cikis kodu: 1]

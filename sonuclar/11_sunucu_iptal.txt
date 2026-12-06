@@ -1,0 +1,5 @@
+$ node 11_sunucu_iptal.mjs
+istemci: TimeoutError
+sunucu: istemci 197 ms sonra bağlantıyı kapattı, iş durduruldu
+
+[cikis kodu: 0]

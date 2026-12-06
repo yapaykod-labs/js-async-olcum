@@ -1,0 +1,10 @@
+$ node 13_donguler.mjs
+for...of + await  : 247 ms
+map + Promise.all : 60 ms
+reduce (yanlış)   : [object Promise]60
+reduce (doğru)    : 220 (311 ms toplamda)
+sayfa geldi: { sayfa: 1, kayit: 25 }
+sayfa geldi: { sayfa: 2, kayit: 50 }
+sayfa geldi: { sayfa: 3, kayit: 75 }
+
+[cikis kodu: 0]

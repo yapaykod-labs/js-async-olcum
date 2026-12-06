@@ -1,0 +1,4 @@
+$ node 10_timers.mjs
+AbortError ABORT_ERR
+
+[cikis kodu: 0]

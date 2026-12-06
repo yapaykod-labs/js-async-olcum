@@ -1,0 +1,159 @@
+{
+  "node": "v24.13.0",
+  "isSureleri": [
+    40,
+    77,
+    114,
+    151,
+    188,
+    64,
+    101,
+    138,
+    175,
+    51,
+    88,
+    125,
+    162,
+    199,
+    75,
+    112,
+    149,
+    186,
+    62,
+    99,
+    136,
+    173,
+    49,
+    86,
+    123,
+    160,
+    197,
+    73,
+    110,
+    147,
+    184,
+    60,
+    97,
+    134,
+    171,
+    47,
+    84,
+    121,
+    158,
+    195
+  ],
+  "sonuclar": [
+    {
+      "strateji": "sirali (for...of + await)",
+      "sureler_ms": [
+        5243,
+        5177,
+        5176,
+        5235,
+        5208
+      ],
+      "enYuksek": 1,
+      "basarili": 40,
+      "reddedilen": 0,
+      "durum": "basarili"
+    },
+    {
+      "strateji": "Promise.all (hepsi birden)",
+      "sureler_ms": [
+        17,
+        7,
+        7,
+        5,
+        5
+      ],
+      "enYuksek": 10,
+      "basarili": 10,
+      "reddedilen": 30,
+      "durum": "HATA: HTTP 429"
+    },
+    {
+      "strateji": "Promise.allSettled (hepsi birden)",
+      "sureler_ms": [
+        203,
+        204,
+        201,
+        203,
+        203
+      ],
+      "enYuksek": 10,
+      "basarili": 10,
+      "reddedilen": 30,
+      "durum": "HATA: 30 istek reddedildi"
+    },
+    {
+      "strateji": "parti parti (10lu Promise.all)",
+      "sureler_ms": [
+        795,
+        810,
+        809,
+        794,
+        811
+      ],
+      "enYuksek": 10,
+      "basarili": 40,
+      "reddedilen": 0,
+      "durum": "basarili"
+    },
+    {
+      "strateji": "havuz limit=2",
+      "sureler_ms": [
+        2648,
+        2621,
+        2621,
+        2647,
+        2632
+      ],
+      "enYuksek": 2,
+      "basarili": 40,
+      "reddedilen": 0,
+      "durum": "basarili"
+    },
+    {
+      "strateji": "havuz limit=5",
+      "sureler_ms": [
+        1138,
+        1121,
+        1131,
+        1141,
+        1137
+      ],
+      "enYuksek": 5,
+      "basarili": 40,
+      "reddedilen": 0,
+      "durum": "basarili"
+    },
+    {
+      "strateji": "havuz limit=10",
+      "sureler_ms": [
+        624,
+        640,
+        637,
+        651,
+        623
+      ],
+      "enYuksek": 10,
+      "basarili": 40,
+      "reddedilen": 0,
+      "durum": "basarili"
+    },
+    {
+      "strateji": "havuz limit=20",
+      "sureler_ms": [
+        3,
+        2,
+        2,
+        2,
+        2
+      ],
+      "enYuksek": 10,
+      "basarili": 10,
+      "reddedilen": 10,
+      "durum": "HATA: HTTP 429"
+    }
+  ]
+}

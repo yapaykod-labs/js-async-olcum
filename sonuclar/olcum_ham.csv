@@ -1,0 +1,9 @@
+strateji;tur1;tur2;tur3;tur4;tur5;en_yuksek_eszamanli;basarili_200;reddedilen_429;durum
+sirali (for...of + await);5243;5177;5176;5235;5208;1;40;0;basarili
+Promise.all (hepsi birden);17;7;7;5;5;10;10;30;HATA: HTTP 429
+Promise.allSettled (hepsi birden);203;204;201;203;203;10;10;30;HATA: 30 istek reddedildi
+parti parti (10lu Promise.all);795;810;809;794;811;10;40;0;basarili
+havuz limit=2;2648;2621;2621;2647;2632;2;40;0;basarili
+havuz limit=5;1138;1121;1131;1141;1137;5;40;0;basarili
+havuz limit=10;624;640;637;651;623;10;40;0;basarili
+havuz limit=20;3;2;2;2;2;10;10;10;HATA: HTTP 429

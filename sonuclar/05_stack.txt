@@ -1,0 +1,11 @@
+$ node 05_stack.mjs
+--- kullaniciBulAwaitsiz
+Error: bağlantı koptu
+    at veritabaniSorgusu (file:///./05_stack.mjs:5:9)
+    at async file:///./05_stack.mjs:12:9
+--- kullaniciBulAwaitli
+Error: bağlantı koptu
+    at veritabaniSorgusu (file:///./05_stack.mjs:5:9)
+    at async kullaniciBulAwaitli (file:///./05_stack.mjs:9:48)
+
+[cikis kodu: 0]
