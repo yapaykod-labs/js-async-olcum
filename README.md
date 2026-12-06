@@ -1,7 +1,7 @@
 # JavaScript async/await ve eşzamanlılık ölçümü (Node 24)
 
 Aynı 40 isteği, aynı anda en fazla 10 isteği kabul eden yerel bir deney sunucusuna sekiz farklı yolla gönderdik: sırayla, `Promise.all` ile, `Promise.allSettled` ile, 10'lu partiler hâlinde ve limiti 2/5/10/20 olan bir işçi havuzuyla. Her yöntem için toplam süreye, sunucunun gördüğü en yüksek eşzamanlı istek sayısına ve 429 yanıtlarına baktık. Yanında async/await'in sık görülen tuzaklarını (forEach, olay döngüsü sırası, yakalanmamış red, `return` / `return await`, `Promise.race` ile zaman aşımının bellek bedeli, AbortSignal ile iptal) çalıştırılabilir küçük betikler olarak topladık. Ölçümlerin anlatımı ve yorumları YapayKod'daki makalede:
-Makale: MAKALE_URL
+Makale: https://yapaykod.com/t/79
 
 Bu depo, makaledeki her sayıyı ve her çıktıyı kendi bilgisayarında yeniden üretebilmen için var.
 
